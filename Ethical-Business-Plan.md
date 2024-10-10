@@ -1,9 +1,9 @@
 A. Company Name of Fictitious Company (make it a name you would like --
-treat this like a real startup). Remember this must be a tech company.
+treat this like a real startup). Remember this must be a tech company.\n
     a. Company Name: HeartTrack
 
 B. Long-Term Vision Statement -- write in full paragraphs not bullets a
-statement that addresses each of the questions below.
+statement that addresses each of the questions below.\n
     i. Goals: What are the goals?
         1. HeartTrack's goals aim to provide the user with a wearable device
             to better improve the user's overall health by providing reliable
