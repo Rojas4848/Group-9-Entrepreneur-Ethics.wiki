@@ -12,6 +12,7 @@ HeartTrack's mission is to make sure that individuals have the control of their 
 **C.  Strategy with Ethical Impacts AND Ethical Safeguards**
 
 _1. Company Summary_
+
 HeartTrack focuses on creating and maintaining wearable devices that improve patients’ health by monitoring health measurements. This device will be designed to be synchronized with a mobile application which encapsulates all of the important health data of the user.  The data will be accessible to the user, as well as any other healthcare providers with whom the user wishes to share with. The device and application are scaled to be used by both one user (the patient) and multiple people at the same time (healthcare providers). This device will be fully maintained by the company and constantly improving according to the patients’ needs and wishes.
 
 _2. ONE Objective and Key Result OKR_
@@ -51,9 +52,9 @@ A potential ethical issue that could arise from this OKR is data privacy. One of
 
 </table>
 
-**Analysis of Ethical Impact Risk:**
-Customer / User Stakeholder: The financial risk of the client using HeartTrack is low, as they do not have any finances at stake while using the device/application. However, their privacy risk is high as it is their data that is being collected and at risk to be published. Their conflicting interest risk is medium as their number one goal from using the product is a user friendly experience and data privacy, while the healthcare providers may prioritize convenience.
-Company Stakeholder: The financial risk of the company is high because of the financial investment in creating the best possible product. The company could experience tremendous financial losses if something goes wrong. However, their privacy risk is low as there is no correlation between the company and privacy. While the company is ethically driven and prioritizes the client’s privacy, it wouldn’t be as affected by a data privacy issue. Their conflicting interest risk is medium as their number one goal from creating the product is data privacy and profit, while the healthcare providers may prioritize convenience.
+**Analysis of Ethical Impact Risk:**<br/>
+Customer / User Stakeholder: The financial risk of the client using HeartTrack is low, as they do not have any finances at stake while using the device/application. However, their privacy risk is high as it is their data that is being collected and at risk to be published. Their conflicting interest risk is medium as their number one goal from using the product is a user friendly experience and data privacy, while the healthcare providers may prioritize convenience.<br/>
+Company Stakeholder: The financial risk of the company is high because of the financial investment in creating the best possible product. The company could experience tremendous financial losses if something goes wrong. However, their privacy risk is low as there is no correlation between the company and privacy. While the company is ethically driven and prioritizes the client’s privacy, it wouldn’t be as affected by a data privacy issue. Their conflicting interest risk is medium as their number one goal from creating the product is data privacy and profit, while the healthcare providers may prioritize convenience.<br/>
 Healthcare Provider Stakeholder: The financial risk of the healthcare providers is low as they have no finances invested in the device. The privacy risk is medium as their patients’ privacy is very important. Healthcare providers’ reputation depends on the efficacy of their patients’ data hiding, although they would not be responsible for any data privacy issue in this case, as it is the company’s responsibility to. Their conflicting interest risk is medium as their number one goal from using the product is learning about patterns in their patients’ health, while the company may prioritize profit in some cases.
 
 
