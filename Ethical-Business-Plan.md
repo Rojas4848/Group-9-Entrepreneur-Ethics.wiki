@@ -22,5 +22,35 @@ _3. Ethical Impact(s)/Issue(s)_
 
 A potential ethical issue that could arise from this OKR is data privacy. One of HeartTrack’s main goals is to collect some of the most sensitive data points from the user. Moreover, one of this objective’s key results is to collect the users’ opinions about the device and application. So, it is important to keep in mind that this could result in consent issues. This could impact the users’ trust in the company which is very problematic as our number one goal is to be transparent with our clients. One real-life example of this ethical issue is the Fitbit tracker which faced criticism over sharing its users’ data with third parties (Evans, 2023). This highlights one of the impacts that data sharing could have on the users, which is selling users’ information in order to better target advertising. This source mentions some serious impacts that this ethical issue could have, such as hiking up health insurances, government access to the data, or even sharing GPS locations with law enforcement. These are all some impacts that we should be conscious about in order to deliver the best data privacy to our stakeholders.
 
+Expected Ethical Impact Risk Table
+<table>
+  <tr>
+    <th>Stakeholder</th>
+    <th>Financial Risk</th>
+    <th>Privacy Risk</th>
+    <th>Conflicting Interest Risk</th>
+  </tr>
+  <tr>
+    <td>Customer</td>
+    <td>Low</td>
+    <td>High</td>
+    <td>Mid</td>
+  </tr>
+  <tr>
+    <td>Company</td>
+    <td>High</td>
+    <td>Low</td>
+    <td>Mid</td>
+  </tr>
+  <tr>
+    <td>Healthcare Providers</td>
+    <td>Low</td>
+    <td>Mid</td>
+    <td>Mid</td>
+  </tr>
+
+</table>
+
+
 _4. Ethical Safeguard(s)_
 One method of allowing for undated features to better inform and engage users would be to send out notifications when these updates are being sent out and be transparent with what is being added or what is being changed. This will help the user with being able to grow their trust with the device and know that the company has their best interests into making sure that they are putting out the best device possible for the public. “Those that conceal how they use personal data and fail to provide value for it stand to lose customers’ goodwill–and their business” [2]. Another potential method involves transparency but with the device as a whole and not just with updates. Giving the user a better idea of how the device works and what is incorporated to make sure the data that is being received is accurate and reliable. Overall, I think that the biggest thing with the device is that transparency from the company has to be set to a high standard.
