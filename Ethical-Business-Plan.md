@@ -12,6 +12,8 @@ The idea of a wearable device came from a need. There will always be countless o
 The values that HeartTrack has is to provide constant innovation for users, by that we mean that HeartTrack will constantly evolve in all avenues of the device. Its boundaries will be constantly pushed to ensure that this wearable technology stays ahead of the curve for monitoring health. HeartTrack will provide top-tier security for the user and all their data. One value that we believe is the biggest is that HeartTrack will be honest and transparent with users so that users will feel the most comfort with not just the technology but with the company as a whole. HeartTrack's mission is to make sure that individuals have the control of their well-being by having a piece of technology that provides accurate, reliable health data through the wearable device. HeartTrack is dedicated to helping others enhance lives in several different ways like promoting better health habits, creating diet plans, and maintaining current diet plans.<br/>
 
 ## B.4 Key Questions
+How can we ensure that our device provides reliable, accurate, and actionable health data that users can trust? <br/>
+How can we make HeartTrack accessible to users globally, regardless of income, location, or healthcare infrastructure?
 
 # C. Strategy with Ethical Impacts AND Ethical Safeguards
 ## C.1 OKRs
