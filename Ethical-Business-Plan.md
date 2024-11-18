@@ -23,16 +23,29 @@ The HeartTrack device will achieve user satisfaction and product accuracy throug
 ### OKR #3
 
 ## C.2 Metrics
+### OKR #1
+
+### OKR #2
+
+### OKR #3
 
 ## C.3 Ethical Impact(s)/Issue(s)
 ### OKR #1
 A potential ethical issue that could arise from this OKR is data privacy. One of HeartTrack’s main goals is to collect some of the most sensitive data points from the user. Moreover, one of this objective’s key results is to collect the users’ opinions about the device and application. So, it is important to keep in mind that this could result in consent issues. This could impact the users’ trust in the company which is very problematic as our number one goal is to be transparent with our clients. One real-life example of this ethical issue is the Fitbit tracker which faced criticism over sharing its users’ data with third parties (Evans, 2023). This highlights one of the impacts that data sharing could have on the users, which is selling users’ information in order to better target advertising. This source mentions some serious impacts that this ethical issue could have, such as hiking up health insurances, government access to the data, or even sharing GPS locations with law enforcement. These are all some impacts that we should be conscious about in order to deliver the best data privacy to our stakeholders. 
+
+### OKR #2
+
+### OKR #3
 
 ## C.4 Ethical Safeguards
 ### OKR #1
 Many safeguards can be developed in order to avoid the ethical impact of data security in HeartTrack. For instance, we could use transparency about what exactly is being collected from the user by laying all the information in front of the user. By focusing on the UI/UX of the product, we could create a detailed dashboard that shows the user all of the data collected. To design this safeguard, we would need an ethics expert to provide us with what needs to be shared with the user from an ethical perspective. Moreover, a UI designer will be needed to design the best, most seamless UX, a front-end developer will be needed to write the software for the design, as well as a QA engineer to test the dashboard and make sure there are no issues. We can also measure the effectiveness of this safeguard by testing it, as well as asking for user feedback frequently. Another safeguard that can be implemented is informed consent. It is important to realize that many tech users are not aware of users’ terms and agreements while they are using tech products. In fact, according to a survey from a security organization, “The vast majority of Americans do not fully read privacy agreements before agreeing to them. 98% of respondents agreed to a fake consent form that offered the naming rights to their firstborn child. Less than 2% caught the prank.” (Vigderman, 2024) So, being transparent with the users in HeartTrack, and using clear communication is crucial. Our safeguard will include using easy language in our consent forms, and allowing the user to read them thoroughly before accepting them. This could be implemented by using code functionalities such as timer functions that would prevent the user from submitting terms and agreements forms before reading them. This would ensure that the user reads carefully the terms and conditions before signing. To carry this through, we will need a data security expert or engineer to help us enhance our security measures. We will also need a legal expert to guide us through data protection laws and help us draft clear consent forms. Back
 end software engineers will also be needed to achieve this to write the necessary code that will implement the forms and send them to the servers. This safeguard’s effectiveness can be easily assessed based on the users’ feedback as well as the number of users who opt in vs opt out of the consent. Moreover, we can test it by appointing an ethics committee who will be responsible for ensuring our ethical standards are being met.
 
+### OKR #2
+
+### OKR #3
+
 References<br/>
-Evans, M. (2023) Where is all your health data going? the google and fitbit scandal explained, TechRadar. Available at: https://www.techradar.com/health-fitness/fitness-trackers/google-and-fitbit-scandal-explained (Accessed: 12 October 2024)
+Evans, M. (2023) Where is all your health data going? the google and fitbit scandal explained, TechRadar. Available at: https://www.techradar.com/health-fitness/fitness-trackers/google-and-fitbit-scandal-explained (Accessed: 12 October 2024)<br/>
 Vigderman, A. (2024) Americans get an F on Digital Privacy Knowledge, Security.org. Available at: https://www.security.org/digital-security/american-digital-privacy-knowledge/ (Accessed: 12 October 2024).
