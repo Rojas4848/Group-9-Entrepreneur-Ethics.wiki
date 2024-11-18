@@ -1,7 +1,7 @@
 # A. Company Name of Fictitious Company
 HeartTrack
 
-# B. Long-Term Vision Statement -- write in full paragraphs not bullets
+# B. Long-Term Vision Statement
 ## B.1 Goals
 HeartTrack's goals aim to provide the user with a wearable device to better improve the user's overall health by providing reliable and accurate data regarding one's health. There will be a strong focus on the security of the user's data while also being compatible with other health platforms and being accessible with various healthcare providers. HeartTrack also aims to offer a device that is affordable, durable, and accessible for users all around the world.<br/><br/>
 
