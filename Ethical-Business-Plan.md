@@ -28,6 +28,9 @@ These stakeholders include our users, healthcare providers who utilize data from
 
 ## C.2 Metrics
 ### OKR #1
+A concrete and measurable metric for this OKR is accuracy of health data measurements. This means we can measure the variance between HeartTrack's health data (such as steps, heart rate and others) and other clinical devices. For instance, HeartTrack’s heart rate measurement should be within 3% of a medical-grade ECG. There should be a 95% or higher correlation with clinical-grade devices in order to regard the product as successful.
+
+Another measurable metric for this OKR would be Average customer satisfaction score from user surveys. This means we can measure user satisfaction by conducting surveys and using scales 0 to 10, or 0% to 100%. An average user satisfaction score of 80% or higher would be our success benchmark for this product.
 
 ### OKR #2
 
