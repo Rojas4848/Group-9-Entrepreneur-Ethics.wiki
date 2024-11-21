@@ -22,9 +22,4 @@ Sundar Pichai is the CEO of Alphabet Inc., a subsidiary of Google, one of the mo
 Dr. Latanya Sweeney is a professor of Computer Science at Harvard University and the founder of the Data Privacy Lab. Dr. Sweeney’s work on privacy laws and data de-identification has shaped many of the best practices followed by companies today. Dr. Sweeney has also advised government agencies and corporations on data privacy and ethics [6]. Her expertise in data privacy and ethics is crucial for HeartTrack, particularly given the sensitive health data our devices will handle. Given the importance of ensuring that HeartTrack’s devices are not only accurate but also ethically sound, Dr. Sweeney’s insights on data anonymization and algorithmic fairness will be invaluable in ensuring that our wearable devices are both effective and respectful of users' privacy rights. Her academic approach to privacy also ensures that HeartTrack will operate in compliance with the most rigorous ethical standards in the tech industry.
 
 
-# Works Cited
-[4] Kate Crawford, “About”. Available: https://katecrawford.net/about. [Accessed: Nov. 10, 2024] <br/>
-[5] Sundar Pichai. 2024. Wikipedia. https://en.wikipedia.org/wiki/Sundar_Pichai. [Accessed: Nov. 10, 2024] <br/>
-[6] Latanya Sweeney. Harvard Kennedy School. https://www.hks.harvard.edu/faculty/latanya-sweeney. [Accessed: Nov. 10, 2024] <br/>
-
 
