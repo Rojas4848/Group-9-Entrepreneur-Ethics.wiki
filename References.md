@@ -1,1 +1,3 @@
-* Will be completed soon *
+[1] Evans, M. (2023) Where is all your health data going? the google and fitbit scandal explained, TechRadar. Available at: https://www.techradar.com/health-fitness/fitness-trackers/google-and-fitbit-scandal-explained (Accessed: 12 October 2024)<br/>
+[2] Vigderman, A. (2024) Americans get an F on Digital Privacy Knowledge, Security.org. Available at: https://www.security.org/digital-security/american-digital-privacy-knowledge/ (Accessed: 12 October 2024).<br/>
+[3] Jason Peres da Silva. 2023. Privacy Data Ethics of Wearable Digital Health Technology. Center for Digital Health, Brown University. Retrieved May 4, 2023, from https://cdh.brown.edu/news/2023-05-04/ethics-wearables
