@@ -35,6 +35,9 @@ Another measurable metric for this OKR would be Average customer satisfaction sc
 ### OKR #2
 
 ### OKR #3
+A metric for this OKR would be creating a user retention rate that measures the percentage of users who continue to engage with HeartTrack over a given time. It is an essential metric for assessing how well the product maintains user interest and long-term value, particularly after implementing new features or updates. Calculating the number of users from the beginning of a period to the number of users at the end of a period. 
+
+Another metric for this OKR would be creating a health goal achievement rate that measures how effectively HeartTrack helps users meet their personal health objectives. This metric assesses both the product's functionality and its ability to positively influence user behavior.
 
 ## C.3 Ethical Impact(s)/Issue(s)
 ### OKR #1
